@@ -1,7 +1,7 @@
 ---
 title: Microsoft Authentication in a Vue.js Single-Page Applications
 date: 2026-03-01 00:00:00 -000
-image: assets/img/BlogPosts/VuejsIcon.png
+image: assets/img/BlogPosts/Icon_VueJs.png
 categories: [Dev]
 description: How to configure Microsoft Authentication on a Vue.js Single Page Application (SPA)
 tags: [Vue.js, Dev, JavaScript, Msal, Entra, Authentication, Auth]

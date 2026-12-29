@@ -1,7 +1,7 @@
 ---
 title: Adding Middleware to C Sharp Web API Projects
 date: 2025-12-1 00:00:00 -000
-image: assets/img/BlogPosts/CSharpIcon.png
+image: assets/img/BlogPosts/Icon_CSharp.png
 categories: [Dev]
 description: A quick guide on how to set up Middleware on C Sharp Web APIs
 tags: [CSharp, Dev, Api]

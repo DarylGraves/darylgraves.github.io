@@ -1,7 +1,7 @@
 ---
 title: How to Quickly Spot Missing Routine Reports
 date: 2025-6-1 00:00:00 -000
-image: assets/img/BlogPosts/OutlookIcon.png
+image: assets/img/BlogPosts/Icon_Outlook.png
 categories: [Productivity]
 description: If a routine email doesn't arrive, would you notice?
 tags: [Outlook, Office365, QuickTips]

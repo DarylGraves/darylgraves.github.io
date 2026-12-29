@@ -1,7 +1,7 @@
 ---
 title: Microsoft Authentication in C# Web APIs
 date: 2026-02-01 00:00:00 -000
-image: assets/img/BlogPosts/CSharpIcon.png
+image: assets/img/BlogPosts/Icon_CSharp.png
 categories: [Dev]
 description: How to configure Microsoft Authentication for a Dotnet WebApi Project
 tags: [CSharp, Dev, Api, WebApi]

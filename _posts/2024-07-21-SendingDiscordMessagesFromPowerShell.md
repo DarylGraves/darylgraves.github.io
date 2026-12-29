@@ -2,7 +2,7 @@
 title: Sending Discord Messages from PowerShell
 description: How to use the Discord API to send messages to your channel.
 date: 2024-07-21 00:00:00 -000
-image: assets/img/BlogPosts/DiscordIcon.png
+image: assets/img/BlogPosts/Icon_Discord.png
 categories: [Fun]
 tags: [PowerShell, Discord, Api]
 ---

@@ -1,7 +1,7 @@
 ---
 title: A Script to Purge Container Registries
 date: 2025-8-1 00:00:00 -000
-image: assets/img/BlogPosts/AzureContainerRegistry.png
+image: assets/img/BlogPosts/Icon_AzureContainerRegistry.png
 categories: [Dev]
 description: Are you reusing tags in your ACR? The old ones are still taking up storage!
 tags: [Docker, Dev, Containers, Azure]
