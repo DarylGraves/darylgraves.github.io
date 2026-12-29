@@ -4,15 +4,15 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-## Quick Summary
-Thirty-something IT Professional with a variety of experience across various Microsoft technologies. I am passionate about continuous-learning, new technologies and sharing knowledge with others. 
+I am a thirty-something IT Professional who is passionate about continuous-learning and sharing my knowledge with others.
 
-I enjoy automating solutions and use PowerShell as my weapon of choice. Recently I have transitioned from a SysAdmin role to become a Cloud Engineer where I spend most of my time designing, implementing and maintaining a wide range of environments in Microsoft Azure.
+I have worked in IT for over a decade and in 2023 I moved from a SysAdmin role to become a Cloud Engineer where I am now responsible for 30+ Azure environments at a global engineering services company.
 
 ![Focusing on the Cloud](assets/img/AboutPage/FocusingOnTheCloud.jpg){: .center-image }
-*Focusing on the Cloud*
+*My wife and I focusing on the Cloud*
 
 ## Certifications
+- [Databricks Fundamentals](https://credentials.databricks.com/31a54be4-66fb-43a0-8891-3e0e722e14aa) (Sep 2025)
 - [Microsoft Certified: Azure Solutions Architect Expert](https://learn.microsoft.com/en-gb/users/darylgraves/credentials/ec8b2326e48ba560?ref=https%3A%2F%2Fwww.linkedin.com%2F) (Dec 2024)
 - [Microsoft Certified: Identity and Access Administrator Associate](https://learn.microsoft.com/en-gb/users/darylgraves/credentials/eb451b88576eebf) (Sep 2023)
 - [Microsoft Certified: Security, Compliance, and Identity Fundamentals](https://learn.microsoft.com/en-gb/users/darylgraves/credentials/a5ccaab79ecdfcaf) (Aug 2023)
