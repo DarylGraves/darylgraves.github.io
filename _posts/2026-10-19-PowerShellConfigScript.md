@@ -1,7 +1,7 @@
 ---
 title: PowerShell Lightweight Config Script
 date: 2026-10-19 00:00:00 -000
-image: assets/img/BlogPosts/MatrixIcon.png
+image: assets/img/BlogPosts/PowerShellIcon.png
 categories: [Automation, Productivity]
 description: A small set of PowerShell functions I wrote for quickly storing and retrieving variables from the registry
 tags: [PowerShell]

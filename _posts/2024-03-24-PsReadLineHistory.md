@@ -2,7 +2,7 @@
 title: Enabling Predictive-Intellisense in the PowerShell Terminal
 description: Make PowerShell suggest previous things you've typed!
 date: 2024-03-24 00:00:00 -000
-image: assets/img/BlogPosts/MatrixIcon.png
+image: assets/img/BlogPosts/PowerShellIcon.png
 categories: [Productivity, Automation]
 tags: [PowerShell, PSReadLine]
 ---

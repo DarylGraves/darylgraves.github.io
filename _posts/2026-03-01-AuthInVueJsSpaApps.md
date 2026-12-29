@@ -210,6 +210,7 @@ As `HelloWorld.vue` is the main landing page, I like to update it so I can see t
 ![Landing Page with Name](../assets/img/BlogPosts/VueAuth-Demo.png)
 
 ``` typescript
+{% raw %}
 <template>
   <v-container class="fill-height d-flex flex-column justify-center" max-width="1100">
     <div>
@@ -222,9 +223,7 @@ As `HelloWorld.vue` is the main landing page, I like to update it so I can see t
       <div class="mb-8 text-center">
         <div class="text-body-medium font-weight-light mb-n1">Welcome to</div>
         <div class="text-display-medium font-weight-bold">Vuetify</div>
-        {% raw %}
         <div v-if="auth.token !== ''">{{ auth.account?.name }}</div>
-        {% endraw %}
       </div>
 
       <v-row>
@@ -311,6 +310,7 @@ As `HelloWorld.vue` is the main landing page, I like to update it so I can see t
     },
   ]
 </script>
+{% endraw %} 
 ```
 
 ## Final Steps & Troubleshooting
