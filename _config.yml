@@ -186,6 +186,9 @@ defaults:
       swcache: true
 
 sass:
+  quiet_deps: true
+  silence_deprecations:
+    - import
   style: compressed
 
 compress_html:
