@@ -1,7 +1,7 @@
 ---
 title: Authentication in Azure PowerShell Function Apps 
 date: 2026-01-01 00:00:00 -000
-image: assets/img/BlogPosts/AzureFunctionAppIcon.png
+image: assets/img/BlogPosts/Icon_AzureFunctionApp.png
 categories: [Dev]
 description: How to retrieve authenticated users when the process differs between development and production.
 tags: [PowerShell, Dev, Api, Function Apps]

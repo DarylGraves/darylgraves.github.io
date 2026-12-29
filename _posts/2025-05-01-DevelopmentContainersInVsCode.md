@@ -2,7 +2,7 @@
 title: Dev Containers in VsCode
 description: There's no need to install dependancies locally when VsCode can connect to Docker Containers!
 date: 2025-05-01 00:00:00 -000
-image: assets/img/BlogPosts/VsCodeIcon.png
+image: assets/img/BlogPosts/Icon_VsCode.png
 categories: [Dev]
 tags: [VsCode, Docker, Dev]
 ---

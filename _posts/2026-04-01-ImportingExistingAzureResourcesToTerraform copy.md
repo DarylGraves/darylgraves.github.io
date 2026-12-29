@@ -1,7 +1,7 @@
 ---
 title: Importing Existing Azure Resource Groups into Terraform
 date: 2026-04-01 00:00:00 -000
-image: assets/img/BlogPosts/TerraformIcon.png
+image: assets/img/BlogPosts/Icon_Terraform.png
 categories: [IaC]
 description: How to use aztfexport to add existing resource groups into your existing repository
 tags: [Terraform, Azure]

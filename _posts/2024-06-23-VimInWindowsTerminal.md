@@ -2,7 +2,7 @@
 title: Fixing the Vim Cursor in Windows Terminal
 description: Out of the box, Vim's cursor renders funny in Windows Terminal, here's a fix.
 date: 2024-06-23 00:00:00 -000
-image: assets/img/BlogPosts/VimIcon.png
+image: assets/img/BlogPosts/Icon_Vim.png
 categories: [Dev]
 tags: [Vim, Windows Terminal]
 ---

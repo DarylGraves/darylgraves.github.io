@@ -1,7 +1,7 @@
 ---
 title: Adding Swagger to C# API Projects
 date: 2025-11-1 00:00:00 -000
-image: assets/img/BlogPosts/CSharpIcon.png
+image: assets/img/BlogPosts/Icon_CSharp.png
 categories: [Dev]
 description: Since Dotnet 9.0 was released, Swagger no longer comes with the webapi project and needs to be installed manually instead.
 tags: [CSharp, Dev, Api]
